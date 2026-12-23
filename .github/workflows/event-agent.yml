@@ -58,7 +58,7 @@ jobs:
         if: steps.command.outputs.mode != ''
         uses: actions/create-github-app-token@v3
         with:
-          client-id: ${{ vars.SCHEDULER_APP_CLIENT_ID }}
+          client-id: ${{ vars.GH_APP_CLIENT_ID_SCHEDULED }}
           private-key: ${{ secrets.SCHEDULER_APP_PRIVATE_KEY }}
 
       - name: Resolve branch
@@ -104,7 +104,7 @@ jobs:
         if: steps.command.outputs.mode != '' && steps.branch.outputs.exists == ''
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY_SCHEDULED }}
           MODE: ${{ steps.command.outputs.mode }}
           NUMBER: ${{ github.event.issue.number }}
           COMMENT: ${{ steps.command.outputs.comment }}
@@ -121,8 +121,8 @@ jobs:
         run: |
           set -euo pipefail
           branch="${{ steps.branch.outputs.branch }}"
-          git config user.name "agent-scheduler[bot]"
-          git config user.email "372347309+agent-scheduler[bot]@users.noreply.github.com"
+          git config user.name "agent-scheduled[bot]"
+          git config user.email "372347309+agent-scheduled[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
