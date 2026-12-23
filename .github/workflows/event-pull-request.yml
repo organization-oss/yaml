@@ -32,7 +32,7 @@ jobs:
             csharp|package-cs) default=dotnet ;;
             docker|package-docker) default=docker ;;
             elixir|package-elixir) default=elixir ;;
-            go|package-go) default=go ;;
+            golang|package-go) default=go ;;
             java|package-java) default=java ;;
             kotlin|package-kotlin) default=kotlin ;;
             lua|package-lua) default=lua ;;
@@ -55,8 +55,8 @@ jobs:
             protobuf|proto) default=universal ;;
             graphql|json|sql|xml) default=universal ;;
             assembly|c|prolog|haskell) default=universal ;;
-            devops|lottery|news|stocks|wiki) default=python ;;
-            crosswords|logic-grid|sudoku) default=node ;;
+            devops|lottery|news|routine|stocks|wiki) default=python ;;
+            crosswords|logic-grid|sudoku|go|2048|checkers|chess|minesweeper) default=rust ;;
             *) default=universal ;;
           esac
           language="$(jq -r --arg default "$default" '.ci.language // $default' infra/config/repo.json 2>/dev/null || echo "$default")"

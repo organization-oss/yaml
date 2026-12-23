@@ -6,53 +6,53 @@ Open each repository’s rules page and create or update `main-protection`.
 
 | Repository | Rules |
 | --- | --- |
-| `assembly` | [settings/rules](https://github.com/gardusi-gustavo/assembly/settings/rules) |
-| `c` | [settings/rules](https://github.com/gardusi-gustavo/c/settings/rules) |
-| `cpp` | [settings/rules](https://github.com/gardusi-gustavo/cpp/settings/rules) |
-| `csharp` | [settings/rules](https://github.com/gardusi-gustavo/csharp/settings/rules) |
-| `css` | [settings/rules](https://github.com/gardusi-gustavo/css/settings/rules) |
-| `docker` | [settings/rules](https://github.com/gardusi-gustavo/docker/settings/rules) |
-| `go` | [settings/rules](https://github.com/gardusi-gustavo/go/settings/rules) |
-| `graphql` | [settings/rules](https://github.com/gardusi-gustavo/graphql/settings/rules) |
-| `haskell` | [settings/rules](https://github.com/gardusi-gustavo/haskell/settings/rules) |
-| `html` | [settings/rules](https://github.com/gardusi-gustavo/html/settings/rules) |
-| `java` | [settings/rules](https://github.com/gardusi-gustavo/java/settings/rules) |
-| `json` | [settings/rules](https://github.com/gardusi-gustavo/json/settings/rules) |
-| `kotlin` | [settings/rules](https://github.com/gardusi-gustavo/kotlin/settings/rules) |
-| `lua` | [settings/rules](https://github.com/gardusi-gustavo/lua/settings/rules) |
-| `markdown` | [settings/rules](https://github.com/gardusi-gustavo/markdown/settings/rules) |
-| `prolog` | [settings/rules](https://github.com/gardusi-gustavo/prolog/settings/rules) |
-| `protobuf` | [settings/rules](https://github.com/gardusi-gustavo/protobuf/settings/rules) |
-| `python` | [settings/rules](https://github.com/gardusi-gustavo/python/settings/rules) |
-| `ruby` | [settings/rules](https://github.com/gardusi-gustavo/ruby/settings/rules) |
-| `rust` | [settings/rules](https://github.com/gardusi-gustavo/rust/settings/rules) |
-| `shell` | [settings/rules](https://github.com/gardusi-gustavo/shell/settings/rules) |
-| `sql` | [settings/rules](https://github.com/gardusi-gustavo/sql/settings/rules) |
-| `swift` | [settings/rules](https://github.com/gardusi-gustavo/swift/settings/rules) |
-| `terraform` | [settings/rules](https://github.com/gardusi-gustavo/terraform/settings/rules) |
-| `typescript` | [settings/rules](https://github.com/gardusi-gustavo/typescript/settings/rules) |
-| `wat` | [settings/rules](https://github.com/gardusi-gustavo/wat/settings/rules) |
-| `wit` | [settings/rules](https://github.com/gardusi-gustavo/wit/settings/rules) |
-| `yaml` | [settings/rules](https://github.com/gardusi-gustavo/yaml/settings/rules) |
-| `zig` | [settings/rules](https://github.com/gardusi-gustavo/zig/settings/rules) |
+| `assembly` | [settings/rules](https://github.com/organization-oss/assembly/settings/rules) |
+| `c` | [settings/rules](https://github.com/organization-oss/c/settings/rules) |
+| `cpp` | [settings/rules](https://github.com/organization-oss/cpp/settings/rules) |
+| `csharp` | [settings/rules](https://github.com/organization-oss/csharp/settings/rules) |
+| `css` | [settings/rules](https://github.com/organization-oss/css/settings/rules) |
+| `docker` | [settings/rules](https://github.com/organization-oss/docker/settings/rules) |
+| `go` | [settings/rules](https://github.com/organization-oss/go/settings/rules) |
+| `graphql` | [settings/rules](https://github.com/organization-oss/graphql/settings/rules) |
+| `haskell` | [settings/rules](https://github.com/organization-oss/haskell/settings/rules) |
+| `html` | [settings/rules](https://github.com/organization-oss/html/settings/rules) |
+| `java` | [settings/rules](https://github.com/organization-oss/java/settings/rules) |
+| `json` | [settings/rules](https://github.com/organization-oss/json/settings/rules) |
+| `kotlin` | [settings/rules](https://github.com/organization-oss/kotlin/settings/rules) |
+| `lua` | [settings/rules](https://github.com/organization-oss/lua/settings/rules) |
+| `markdown` | [settings/rules](https://github.com/organization-oss/markdown/settings/rules) |
+| `prolog` | [settings/rules](https://github.com/organization-oss/prolog/settings/rules) |
+| `protobuf` | [settings/rules](https://github.com/organization-oss/protobuf/settings/rules) |
+| `python` | [settings/rules](https://github.com/organization-oss/python/settings/rules) |
+| `ruby` | [settings/rules](https://github.com/organization-oss/ruby/settings/rules) |
+| `rust` | [settings/rules](https://github.com/organization-oss/rust/settings/rules) |
+| `shell` | [settings/rules](https://github.com/organization-oss/shell/settings/rules) |
+| `sql` | [settings/rules](https://github.com/organization-oss/sql/settings/rules) |
+| `swift` | [settings/rules](https://github.com/organization-oss/swift/settings/rules) |
+| `terraform` | [settings/rules](https://github.com/organization-oss/terraform/settings/rules) |
+| `typescript` | [settings/rules](https://github.com/organization-oss/typescript/settings/rules) |
+| `wat` | [settings/rules](https://github.com/organization-oss/wat/settings/rules) |
+| `wit` | [settings/rules](https://github.com/organization-oss/wit/settings/rules) |
+| `yaml` | [settings/rules](https://github.com/organization-oss/yaml/settings/rules) |
+| `zig` | [settings/rules](https://github.com/organization-oss/zig/settings/rules) |
 
 ## games
 
 | Repository | Rules |
 | --- | --- |
-| `crosswords` | [settings/rules](https://github.com/gardusi-gustavo/crosswords/settings/rules) |
-| `logic-grid` | [settings/rules](https://github.com/gardusi-gustavo/logic-grid/settings/rules) |
-| `sudoku` | [settings/rules](https://github.com/gardusi-gustavo/sudoku/settings/rules) |
+| `crosswords` | [settings/rules](https://github.com/organization-oss/crosswords/settings/rules) |
+| `logic-grid` | [settings/rules](https://github.com/organization-oss/logic-grid/settings/rules) |
+| `sudoku` | [settings/rules](https://github.com/organization-oss/sudoku/settings/rules) |
 
 ## data-science
 
 | Repository | Rules |
 | --- | --- |
-| `devops` | [settings/rules](https://github.com/gardusi-gustavo/devops/settings/rules) |
-| `lottery` | [settings/rules](https://github.com/gardusi-gustavo/lottery/settings/rules) |
-| `news` | [settings/rules](https://github.com/gardusi-gustavo/news/settings/rules) |
-| `stocks` | [settings/rules](https://github.com/gardusi-gustavo/stocks/settings/rules) |
-| `wiki` | [settings/rules](https://github.com/gardusi-gustavo/wiki/settings/rules) |
+| `devops` | [settings/rules](https://github.com/organization-oss/devops/settings/rules) |
+| `lottery` | [settings/rules](https://github.com/organization-oss/lottery/settings/rules) |
+| `news` | [settings/rules](https://github.com/organization-oss/news/settings/rules) |
+| `stocks` | [settings/rules](https://github.com/organization-oss/stocks/settings/rules) |
+| `wiki` | [settings/rules](https://github.com/organization-oss/wiki/settings/rules) |
 
 ## meta
 

@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   release:
-    uses: gardusi-gustavo/yaml/.github/workflows/event-release.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-release.yml@release/v1

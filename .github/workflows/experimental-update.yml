@@ -24,7 +24,7 @@ jobs:
           for pair in "pull-request.yml:.github/workflows/event-pull-request.yml" "release.yml:.github/workflows/event-release.yml"; do
             source="${pair%%:*}"
             target="${pair#*:}"
-            url="https://raw.githubusercontent.com/gardusi-gustavo/yaml/release/v1/templates/event/${source}"
+            url="https://raw.githubusercontent.com/organization-oss/yaml/release/v1/templates/event/${source}"
             curl -fsSL "$url" -o "/tmp/${source}"
             if ! cmp -s "/tmp/${source}" "$target" 2>/dev/null; then
               mkdir -p "$(dirname "$target")"

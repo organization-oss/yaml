@@ -25,13 +25,13 @@ Every consumer carries three flat callers:
 Pin the reusable workflows to `release/v1`:
 
 ```yaml
-uses: gardusi-gustavo/yaml/.github/workflows/event-pull-request.yml@release/v1
+uses: organization-oss/yaml/.github/workflows/event-pull-request.yml@release/v1
 ```
 
 ## Governance
 
 Governance manifests live in
-[`json/governance/`](https://github.com/gardusi-gustavo/json/tree/main/governance).
+[`json/governance/`](https://github.com/organization-oss/json/tree/main/governance).
 Executable governance checks live in `shell/infra/scripts/governance/`.
 
 ## Profile

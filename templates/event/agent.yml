@@ -16,5 +16,5 @@ jobs:
     if: >-
       startsWith(github.event.comment.body, '/agent') &&
       github.event.comment.user.type != 'Bot'
-    uses: gardusi-gustavo/yaml/.github/workflows/event-agent.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-agent.yml@release/v1
     secrets: inherit

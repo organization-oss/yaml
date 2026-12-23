@@ -102,7 +102,7 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL \
-            https://raw.githubusercontent.com/gardusi-gustavo/shell/main/infra/scripts/agent/agent.sh \
+            https://raw.githubusercontent.com/organization-oss/shell/main/infra/scripts/agent/agent.sh \
             -o /tmp/agent.sh
           bash /tmp/agent.sh "$MODE" "$NUMBER" "$COMMENT"
 

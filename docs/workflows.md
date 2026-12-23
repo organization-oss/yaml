@@ -43,7 +43,7 @@ permissions:
 jobs:
   ci:
     if: github.event.pull_request.draft == false
-    uses: gardusi-gustavo/yaml/.github/workflows/event-pull-request.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-pull-request.yml@release/v1
 ```
 
 The caller job stays `ci` on purpose: the required check context is `ci / ci`,
@@ -60,7 +60,7 @@ permissions:
   contents: write
 jobs:
   release:
-    uses: gardusi-gustavo/yaml/.github/workflows/event-release.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-release.yml@release/v1
 ```
 
 ## Repository surface
