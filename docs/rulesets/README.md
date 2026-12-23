@@ -11,10 +11,13 @@ One standard ruleset for every active repository in `organization-oss`.
 | Non-fast-forward | blocked |
 | Linear history | required |
 | Pull request | required, **1 approval**, dismiss stale |
-| Code Owner review | required (`* @gardusi-gustavo`) |
 | Merge method | squash only |
 | Bypass actors | none |
 | Bot approvals | never; only the operator approves |
+
+CODEOWNERS is not required and is not inherited from `.github`. The approval is
+satisfied by the main account (`@gardusi-gustavo`); the GitHub Apps never approve
+or merge.
 
 Organization-level rulesets require GitHub Team; on the current Free plan this
 is applied per repository. `private` stays on `@gardusi-gustavo` and cannot use
@@ -46,8 +49,7 @@ The script:
 - creates or updates `main-protection` only with `--apply --yes`.
 
 Run `--check` after creating a new repository and `--apply --yes --repo <name>`
-when the ruleset is missing, then restore CODEOWNERS in the new repository if
-needed.
+when the ruleset is missing.
 
 ## Order
 
