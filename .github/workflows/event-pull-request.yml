@@ -45,7 +45,7 @@ jobs:
             shell|package-sh) default=shell ;;
             swift|package-swift) default=swift ;;
             terraform|package-terraform) default=terraform ;;
-            typescript|package-ts) default=node ;;
+            typescript|javascript|package-ts) default=node ;;
             html|user-interface|package-ui) default=html ;;
             css) default=css ;;
             wat|webassembly-text|package-wat) default=universal ;;
@@ -55,8 +55,8 @@ jobs:
             protobuf|proto) default=universal ;;
             graphql|json|sql|xml) default=universal ;;
             assembly|c|prolog|haskell) default=universal ;;
-            devops|lottery|news|routine|stocks|wiki) default=python ;;
-            crosswords|logic-grid|sudoku|go|2048|checkers|chess|minesweeper) default=rust ;;
+            devops|lists|dashboard-template|lottery|news|routine|stocks|wiki) default=python ;;
+            crosswords|logic-grid|sudoku|go|2048|checkers|chess|minesweeper|game-template) default=rust ;;
             *) default=universal ;;
           esac
           language="$(jq -r --arg default "$default" '.ci.language // $default' infra/config/repo.json 2>/dev/null || echo "$default")"
