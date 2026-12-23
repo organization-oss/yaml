@@ -10,14 +10,13 @@ One standard ruleset for every active repository in `organization-oss`.
 | Deletion | blocked |
 | Non-fast-forward | blocked |
 | Linear history | required |
-| Pull request | required, **1 approval**, dismiss stale |
+| Pull request | required, **0 required approvals**, dismiss stale |
 | Merge method | squash only |
 | Bypass actors | none |
-| Bot approvals | never; only the operator approves |
+| Bot approvals | never; the apps never approve or merge |
 
-CODEOWNERS is not required and is not inherited from `.github`. The approval is
-satisfied by the main account (`@gardusi-gustavo`); the GitHub Apps never approve
-or merge.
+CODEOWNERS is not required and is not inherited from `.github`. The main account
+(`@gardusi-gustavo`) merges PRs; the GitHub Apps never approve or merge.
 
 Organization-level rulesets require GitHub Team; on the current Free plan this
 is applied per repository. `private` stays on `@gardusi-gustavo` and cannot use
