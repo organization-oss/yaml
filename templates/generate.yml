@@ -40,7 +40,7 @@ jobs:
         if: steps.check.outputs.exists == ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY_SCHEDULED }}
           ISSUE: ${{ inputs.issue }}
         run: |
           set -euo pipefail

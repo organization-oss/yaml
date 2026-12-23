@@ -32,7 +32,7 @@ issue. A second dispatch exits if the branch already has an open PR.
 
 It uses `infra/scripts/generate.sh` in the repository, the repository's own
 `GITHUB_TOKEN`, and opens a **draft** PR. It never approves or merges.
-The script runs `opencode run --auto` with `DEEPSEEK_API_KEY`; the secret must
+The script runs `opencode run --auto` with `DEEPSEEK_API_KEY_SCHEDULED`; the secret must
 exist in the repository.
 
 Required repository settings, once per repo:
