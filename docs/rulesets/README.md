@@ -1,6 +1,6 @@
 # Main protection rulesets
 
-One standard ruleset for every active repository.
+One standard ruleset for every active repository in `organization-oss`.
 
 ## Rules
 
@@ -11,61 +11,50 @@ One standard ruleset for every active repository.
 | Non-fast-forward | blocked |
 | Linear history | required |
 | Pull request | required, **1 approval**, dismiss stale |
-| Required check | `ci / ci` |
+| Code Owner review | required (`* @gardusi-gustavo`) |
+| Merge method | squash only |
 | Bypass actors | none |
 | Bot approvals | never; only the operator approves |
+
+Organization-level rulesets require GitHub Team; on the current Free plan this
+is applied per repository. `private` stays on `@gardusi-gustavo` and cannot use
+rulesets on Free.
 
 Files:
 
 | File | Use |
 | --- | --- |
-| `main.json` | repositories with the `event-pull-request` workflow |
-| `main-no-checks.json` | repositories without CI (profile, `wit`) |
+| `main.json` | canonical ruleset for all organization-oss repositories |
+| `main-no-checks.json` | identical fallback for repositories without CI |
 
 ## Apply
 
-Rulesets are an **authenticated administration API**. SSH cannot create, update,
-or disable them.
-
-### Option A — one-shot credential
-
-Use a temporary fine-grained token with `Administration: write` on all selected
-repositories (or a classic token with `repo` scope):
+Rulesets are an **authenticated administration API**. Use the active `gh auth`
+session with admin access to the organization; no PAT is required.
 
 ```bash
-GH_TOKEN=<admin-token> python3 scripts/apply_rulesets.py --check
-GH_TOKEN=<admin-token> python3 scripts/apply_rulesets.py --apply --yes
+python3 scripts/apply_rulesets.py --check
+python3 scripts/apply_rulesets.py --apply --yes
+python3 scripts/apply_rulesets.py --check --repo routine
 ```
 
 The script:
 
-- reads the repository list from `docs/repository-descriptions.json`;
-- skips retired repositories and the private repo;
-- picks `main.json` when `.github/workflows/event-pull-request.yml` exists,
-  otherwise `main-no-checks.json`;
-- creates or updates the `main-protection` ruleset.
+- lists every repository in `organization-oss` (or uses `--repo`);
+- compares `main-protection` against `docs/rulesets/main.json`;
+- exits non-zero in `--check` mode when a repo is missing the ruleset or drifts;
+- creates or updates `main-protection` only with `--apply --yes`.
 
-Revoke the token immediately afterwards.
-
-### Option B — UI, one repository at a time
-
-```
-Settings → Rules → Rulesets → New branch ruleset
-```
-
-Name `main-protection`, target the default branch, enable deletion, non-fast-forward,
-linear history, pull request, and required status check `ci / ci`, no bypass actors.
+Run `--check` after creating a new repository and `--apply --yes --repo <name>`
+when the ruleset is missing, then restore CODEOWNERS in the new repository if
+needed.
 
 ## Order
 
-1. Merge pending branches first. A ruleset blocks direct pushes, including the
-   operator's SSH key.
+1. Merge pending branches first. A ruleset blocks direct pushes.
 2. Apply rules everywhere.
 3. From that point, every change goes through a pull request.
 
 ## Exceptions
 
-- `wit` and the profile repository have no CI; use the no-checks variant
-  until a test entrypoint exists.
-- `private` is operator-only and is skipped.
-- `workflow-*` are retired and skipped.
+- `private` is outside the organization and is not managed by this script.

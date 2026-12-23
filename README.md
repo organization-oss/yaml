@@ -1,6 +1,6 @@
 # yaml
 
-YAML workflow definitions for `gardusi-gustavo`. See [the repository map](docs/rename-map.md).
+YAML workflow definitions for `organization-oss`. See [the repository map](docs/rename-map.md).
 
 ## Contents
 
@@ -36,5 +36,5 @@ Executable governance checks live in `shell/infra/scripts/governance/`.
 
 ## Profile
 
-The portfolio landing page is
-[`gardusi-gustavo`](https://github.com/gardusi-gustavo/gardusi-gustavo).
+The organization profile is
+[`organization-oss/.github`](https://github.com/organization-oss/.github).
