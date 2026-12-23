@@ -1,0 +1,106 @@
+{
+  "schema": 2,
+  "live_public_repositories": 39,
+  "target_public_repositories": 38,
+  "delete": [
+    {
+      "name": "package-ui",
+      "reason": "split into html and css"
+    }
+  ],
+  "renamed": {
+    "proto": "protobuf",
+    "package-cpp": "cpp",
+    "package-cs": "csharp",
+    "package-docker": "docker",
+    "package-go": "go",
+    "package-java": "java",
+    "package-lua": "lua",
+    "package-md": "markdown",
+    "package-python": "python",
+    "package-rb": "ruby",
+    "package-rs": "rust",
+    "package-sh": "shell",
+    "package-swift": "swift",
+    "package-terraform": "terraform",
+    "package-ts": "typescript",
+    "package-wat": "wat",
+    "package-yml": "yaml",
+    "package-zig": "zig"
+  },
+  "already_deleted": [
+    "database-devops",
+    "database-lottery",
+    "database-news",
+    "database-stocks",
+    "database-wiki",
+    "package-elixir",
+    "package-kotlin",
+    "package-php",
+    "package-scala",
+    "contract-openapi"
+  ],
+  "packages": [
+    "assembly",
+    "c",
+    "cpp",
+    "csharp",
+    "css",
+    "docker",
+    "go",
+    "haskell",
+    "html",
+    "java",
+    "kotlin",
+    "lua",
+    "markdown",
+    "prolog",
+    "python",
+    "ruby",
+    "rust",
+    "shell",
+    "swift",
+    "terraform",
+    "typescript",
+    "wat",
+    "yaml",
+    "zig"
+  ],
+  "created": [
+    {
+      "name": "html",
+      "source": "package-ui/src/html",
+      "path": "languages/html"
+    },
+    {
+      "name": "css",
+      "source": "package-ui/src/css",
+      "path": "languages/css"
+    },
+    {
+      "name": "assembly",
+      "source": "new",
+      "path": "languages/assembly"
+    },
+    {
+      "name": "c",
+      "source": "new",
+      "path": "languages/c"
+    },
+    {
+      "name": "prolog",
+      "source": "new",
+      "path": "languages/prolog"
+    },
+    {
+      "name": "haskell",
+      "source": "new",
+      "path": "languages/haskell"
+    },
+    {
+      "name": "kotlin",
+      "source": "Java translation",
+      "path": "languages/kotlin"
+    }
+  ]
+}

@@ -1,27 +1,30 @@
 # Architecture
 
-The current shape of the workspace, as of the mise-en-place phase.
+The target shape is 37 public repositories: applications, games, one repository
+per language or format, and the profile.
 
 ## Repositories
 
 | Domain | Repos | Role |
-| --- | --- | --- |
-| `contract-*` | 6 | interface contracts (JSON Schema, Protobuf, GraphQL, OpenAPI, SQL, WIT) |
-| `package-*` | 21 | language and tooling references, including `package-yml` and `package-md` |
-| `database-*` | 5 | datasets |
-| `dashboard-*` | 5 | static UIs |
-| `game-*` | 3 | interactive products |
-| meta | 2 | `package-yml`, profile |
+| --- | ---: | --- |
+| applications | 5 | `devops`, `lottery`, `news`, `stocks`, `wiki`; each owns `data/` and `schemas/` |
+| games | 3 | `crosswords`, `logic-grid`, `sudoku` |
+| contracts | 5 | `graphql`, `json`, `protobuf`, `sql`, `wit` |
+| packages | 24 | one reference per language or format, including `html`, `css`, `kotlin`, `yaml` |
+| meta | 1 | `gardusi-gustavo` |
 | private | 1 | operator-only, no automation |
 
-Total: 43 active repositories. The three `workflow-*` repositories are retired; workflow logic lives here.
+Total: 38 public repositories plus `private`. The `database-*`, `dashboard-*`,
+`contract-*`, `package-*`, and `workflow-*` prefixes are retired. See
+[the rename map](rename-map.md).
 
-## Two workflow classes
+## Three event classes
 
-| Class | Lives in | Credential | Enabled |
-| --- | --- | --- | --- |
-| Event | each repo, pointer to `package-yml@release/v1` | `GITHUB_TOKEN` | yes (CI + release) |
-| Scheduled | each repo, thin caller to a reusable workflow | `GITHUB_TOKEN` | **no, by design** |
+| Class | Trigger | Lives in |
+| --- | --- | --- |
+| Pull request | `pull_request` | each repo, pointer to `yaml@release/v1` |
+| Release | `release` | each repo, pointer to `yaml@release/v1` |
+| Agent | `issue_comment` with `/agent` | each repo, pointer to `yaml@release/v1` |
 
 No scheduled workflow is enabled. The templates exist; the schedules do not.
 
@@ -35,12 +38,13 @@ Consequences:
 
 - a bot-created PR does not trigger `pull_request` CI;
 - cross-repo work is a human action, coordinated by an issue;
-- template updates are **pull-based**: each repo checks `package-yml` and opens a PR in itself.
+- template updates are **pull-based**: each repo checks `yaml` and opens a PR in
+  itself.
 
 ## Update flow (designed, not enabled)
 
 ```text
-package-yml/release/v1
+yaml/release/v1
         │  raw fetch, public, no auth
         ▼
 repo experimental update (workflow_dispatch, not enabled)
@@ -58,26 +62,14 @@ not distributed; it only runs when a human dispatches it.
 
 | Repo | Responsibility |
 | --- | --- |
-| `package-yml` | reusable workflows, caller templates, sync and scaffold tools |
-| `package-md` | documentation templates, community health files |
-| `contract-json` | governance inventory, policy, workspace manifest |
-| `package-sh` | shell tooling and agent guardrail blocks |
-
-## Current state
-
-| Item | Count |
-| --- | ---: |
-| Repos with the `event-pull-request.yml` + `event-release.yml` pointer | 40 |
-| Repos with local community files | 39 |
-| Repos with `dependabot.yml` | 41 |
-| Repos with `backup.yml` | 38 |
-| Repos with `deploy.yml` | 4 |
+| `yaml` | reusable workflows, caller templates, sync and scaffold tools |
+| `markdown` | documentation templates, community health files |
+| `json` | governance inventory, policy, workspace manifest, OpenAPI |
+| `shell` | shell tooling and agent guardrail blocks |
 
 ## Known gaps
 
-- `package-cpp` has three failing algorithm tests.
-- `contract-sql` and `database-wiki` lack the pointer and community files.
-- Dependabot version-update configs are still present; they should be removed once
-  the janitor exists.
-- `workflow-event`, `workflow-manual`, and `workflow-scheduled` are retired and should be archived or deleted in the UI after exporting their docs and issues.
-- `release/v1` should be protected in the UI.
+- `cpp` has three failing algorithm tests.
+- `package-ui` is the only repository still waiting for deletion.
+- The prefix removal is complete. Six scaffolded language repositories still need to be created in the GitHub UI.
+- Ruleset application requires the UI; SSH cannot change repository settings.

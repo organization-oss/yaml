@@ -9,9 +9,10 @@ scheduled runs yet.
 | --- | --- | --- |
 | `.github/workflows/event-pull-request.yml` | done in 40 repos | pull-request CI |
 | `.github/workflows/event-release.yml` | done in 40 repos | release event |
-| `.github/CONTRIBUTING.md` | done in 39 | from `package-md` |
-| `.github/SECURITY.md` | done in 39 | from `package-md` |
-| `.github/CODE_OF_CONDUCT.md` | done in 39 | from `package-md` |
+| `.github/workflows/agent.yml` | done in 39 repos | `/agent` comment |
+| `.github/CONTRIBUTING.md` | done in 39 | from `markdown` |
+| `.github/SECURITY.md` | done in 39 | from `markdown` |
+| `.github/CODE_OF_CONDUCT.md` | done in 39 | from `markdown` |
 | `scripts/test.sh` or `infra/config/repo.json` | per repo | CI entrypoint |
 | `infra/docker/ci.dockerfile` | optional | opt-in via `ci.container` |
 
@@ -20,7 +21,7 @@ The split and the removal of every non-PR/tag workflow are staged on the
 
 ## Experimental workflows
 
-They live in `package-yml` only:
+They live in `yaml` only:
 
 ```text
 .github/workflows/experimental-update.yml   pull-based caller sync
@@ -40,7 +41,7 @@ not distributed.
 2. Test entrypoint (`scripts/test.sh` or `.ci.script`).
 3. Validate one experimental workflow with a manual dispatch.
 4. Only then add a `schedule:` to one class at a time.
-5. Track the propagation in a single issue in `package-yml`.
+5. Track the propagation in a single issue in `yaml`.
 
 ## Rules
 

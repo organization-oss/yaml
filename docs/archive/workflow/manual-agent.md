@@ -10,7 +10,7 @@ on:
     types: [created]
 jobs:
   agent:
-    uses: gardusi-gustavo/.github/.github/workflows/reusable-agent.yml@v0.1.1
+    uses: organization-oss/.github/.github/workflows/reusable-agent.yml@v0.1.1
 ```
 
 ## Handler

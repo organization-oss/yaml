@@ -53,11 +53,19 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
 
+      - name: Mint app token
+        id: app
+        if: steps.command.outputs.mode != ''
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.SCHEDULER_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SCHEDULER_APP_PRIVATE_KEY }}
+
       - name: Resolve branch
         id: branch
         if: steps.command.outputs.mode != ''
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           NUMBER: ${{ github.event.issue.number }}
           MODE: ${{ steps.command.outputs.mode }}
         run: |
@@ -78,6 +86,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          token: ${{ steps.app.outputs.token }}
 
       - name: Prepare branch
         if: steps.command.outputs.mode != '' && steps.branch.outputs.exists == ''
@@ -94,7 +103,7 @@ jobs:
       - name: Run the agent
         if: steps.command.outputs.mode != '' && steps.branch.outputs.exists == ''
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           MODE: ${{ steps.command.outputs.mode }}
           NUMBER: ${{ github.event.issue.number }}
@@ -102,7 +111,7 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL \
-            https://raw.githubusercontent.com/gardusi-gustavo/package-sh/main/infra/scripts/agent/agent.sh \
+            https://raw.githubusercontent.com/organization-oss/shell/main/infra/scripts/agent/agent.sh \
             -o /tmp/agent.sh
           bash /tmp/agent.sh "$MODE" "$NUMBER" "$COMMENT"
 
@@ -112,8 +121,8 @@ jobs:
         run: |
           set -euo pipefail
           branch="${{ steps.branch.outputs.branch }}"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "agent-scheduler[bot]"
+          git config user.email "372347309+agent-scheduler[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -127,7 +136,7 @@ jobs:
       - name: Open the draft pull request
         if: steps.command.outputs.mode == 'code' && steps.commit.outputs.changed == 'true'
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           NUMBER: ${{ github.event.issue.number }}
         run: |
           set -euo pipefail
@@ -144,7 +153,7 @@ jobs:
       - name: Report
         if: steps.command.outputs.mode != ''
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app.outputs.token }}
           NUMBER: ${{ github.event.issue.number }}
           MODE: ${{ steps.command.outputs.mode }}
           CHANGED: ${{ steps.commit.outputs.changed }}

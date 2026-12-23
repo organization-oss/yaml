@@ -1,13 +1,13 @@
 # Workflows
 
 Every consumer repository runs exactly two workflows, both named after the event
-and imported from `gardusi-gustavo/package-yml`.
+and imported from `gardusi-gustavo/yaml`.
 
 | File | Trigger |
 | --- | --- |
 | `.github/workflows/event-pull-request.yml` | `pull_request: branches: [main]` |
 | `.github/workflows/event-release.yml` | `release: types: [published]` |
-| `.github/workflows/generate.yml` | manual: one issue → one draft PR |
+| `.github/workflows/agent.yml` | `issue_comment`: `/agent code`, `/agent adjust` |
 
 There is no `ci.yml`, no `release.yml`, and no combined `pipeline.yml`.
 
@@ -20,7 +20,7 @@ workflow can only be referenced as `.github/workflows/<file>.yml`. A path like
 The folder structure lives in the **source**:
 
 ```text
-package-yml/
+yaml/
   templates/event/
     pull-request.yml
     release.yml
@@ -43,7 +43,7 @@ permissions:
 jobs:
   ci:
     if: github.event.pull_request.draft == false
-    uses: gardusi-gustavo/package-yml/.github/workflows/event-pull-request.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-pull-request.yml@release/v1
 ```
 
 The caller job stays `ci` on purpose: the required check context is `ci / ci`,
@@ -60,7 +60,7 @@ permissions:
   contents: write
 jobs:
   release:
-    uses: gardusi-gustavo/package-yml/.github/workflows/event-release.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/event-release.yml@release/v1
 ```
 
 ## Repository surface
@@ -79,7 +79,7 @@ trigger belongs in a consumer.
 
 ## Experimental
 
-Everything else lives in `package-yml` and is inert:
+Everything else lives in `yaml` and is inert:
 
 ```text
 .github/workflows/experimental-update.yml
@@ -145,5 +145,18 @@ over SSH, and opens a pull request. It is idempotent.
 
 - Never edit the two event files by hand; change the template or run the sync.
 - Never copy reusable logic into a repository.
-- Experimental and scheduled workflows stay in `package-yml`.
+- Experimental and scheduled workflows stay in `yaml`.
 - The builder may not modify `.github/workflows/**`.
+
+
+## Comment commands
+
+The agent is manual by design: only an explicit command invokes the model.
+
+| Comment | Result |
+| --- | --- |
+| `/agent code` on an issue | create `agent/issue-<n>` and a draft PR |
+| `/agent adjust <text>` on a PR | change the existing PR branch |
+
+Any other comment is ignored. At most one draft exists per issue because the
+branch is deterministic. Marking the draft ready for review triggers CI.

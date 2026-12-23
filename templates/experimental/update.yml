@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   update:
-    uses: gardusi-gustavo/package-yml/.github/workflows/experimental-update.yml@release/v1
+    uses: organization-oss/yaml/.github/workflows/experimental-update.yml@release/v1

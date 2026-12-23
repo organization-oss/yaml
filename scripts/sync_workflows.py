@@ -54,7 +54,7 @@ LEGACY = [
 ]
 BRANCH = "workflow/callers"
 EXCLUDE = {
-    "gardusi-gustavo/package-yml",
+    "gardusi-gustavo/yaml",
     "gardusi-gustavo/gardusi-gustavo",
     "gardusi-gustavo/contract-wit",
 }
