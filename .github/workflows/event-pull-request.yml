@@ -56,7 +56,7 @@ jobs:
             graphql|json|sql|xml) default=universal ;;
             assembly|c|prolog|haskell) default=universal ;;
             devops|lists|dashboard-template|lottery|news|routine|stocks|wiki) default=python ;;
-            crosswords|logic-grid|sudoku|go|2048|checkers|chess|minesweeper|game-template) default=rust ;;
+            brick-breaker|box-pusher|checkers|chess|crosswords|cryptogram|falling-blocks|four-in-a-row|go|guess-person|guess-sequence|hangman|logic-grid|maze-chase|memory-match|minesweeper|nonograms|paddle-duel|reversi|snake|space-rocks|sudoku|tic-tac-toe|tile-merge|toggle-grid|word-search) default=rust ;;
             *) default=universal ;;
           esac
           language="$(jq -r --arg default "$default" '.ci.language // $default' infra/config/repo.json 2>/dev/null || echo "$default")"
