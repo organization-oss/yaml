@@ -32,7 +32,7 @@ jobs:
             csharp|package-cs) default=dotnet ;;
             docker|package-docker) default=docker ;;
             elixir|package-elixir) default=elixir ;;
-            golang|package-go) default=go ;;
+            golang|games-api|package-go) default=go ;;
             java|package-java) default=java ;;
             kotlin|package-kotlin) default=kotlin ;;
             lua|package-lua) default=lua ;;
