@@ -30,11 +30,9 @@
   "crosswords": "Play-and-forget crossword app: full static UI, no accounts, no progress storage.",
   "logic-grid": "Play-and-forget logic-grid app: full static UI, no accounts, no progress storage.",
   "sudoku": "Play-and-forget Sudoku app: generator, solver, no accounts, no progress storage.",
-  "devops": "Async operations ingestor and dashboard for health, workflows, PR quotas, and backups.",
   "lottery": "Async lottery ingestor and statistical visualizer.",
   "news": "Async news ingestor and reader.",
   "stocks": "Async B3 market ingestor and visualizer.",
-  "wiki": "Async wiki/media ingestor and static knowledge visualizer.",
   "gardusi-gustavo": "Account profile: taxonomy, operating model, and repository map.",
   "private": "Operator-only vault for backups, raw notes, and drafts."
 }

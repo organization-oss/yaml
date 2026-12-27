@@ -7,7 +7,7 @@ per language or format, and the profile.
 
 | Domain | Repos | Role |
 | --- | ---: | --- |
-| applications | 5 | `devops`, `lottery`, `news`, `stocks`, `wiki`; each owns `data/` and `schemas/` |
+| applications | 4 | `lists`, `lottery`, `news`, `stocks`; each owns `data/` and `schemas/` |
 | games | 3 | `crosswords`, `logic-grid`, `sudoku` |
 | contracts | 5 | `graphql`, `json`, `protobuf`, `sql`, `wit` |
 | packages | 24 | one reference per language or format, including `html`, `css`, `kotlin`, `yaml` |
