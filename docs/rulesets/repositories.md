@@ -20,7 +20,6 @@ Open each repository’s rules page and create or update `main-protection`.
 | `json` | [settings/rules](https://github.com/organization-oss/json/settings/rules) |
 | `kotlin` | [settings/rules](https://github.com/organization-oss/kotlin/settings/rules) |
 | `lua` | [settings/rules](https://github.com/organization-oss/lua/settings/rules) |
-| `markdown` | [settings/rules](https://github.com/organization-oss/markdown/settings/rules) |
 | `prolog` | [settings/rules](https://github.com/organization-oss/prolog/settings/rules) |
 | `protobuf` | [settings/rules](https://github.com/organization-oss/protobuf/settings/rules) |
 | `python` | [settings/rules](https://github.com/organization-oss/python/settings/rules) |
