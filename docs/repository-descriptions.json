@@ -13,7 +13,6 @@
   "json": "Contract registry for JSON Schema, OpenAPI 3.1, and account governance.",
   "kotlin": "Reference Kotlin/JVM package that reuses Java code and adds JVM interop.",
   "lua": "Reference Lua package with dependency-free helpers for embedded automation.",
-  "markdown": "Reference Markdown package with templates, standards, and community files.",
   "prolog": "Reference SWI-Prolog package with facts, rules, and PLUnit tests.",
   "protobuf": "Contract registry for Protobuf envelopes, events, and gRPC services.",
   "python": "Reference Python package with ETL pipelines, utilities, and tests.",

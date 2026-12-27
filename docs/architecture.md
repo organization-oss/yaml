@@ -63,7 +63,6 @@ not distributed; it only runs when a human dispatches it.
 | Repo | Responsibility |
 | --- | --- |
 | `yaml` | reusable workflows, caller templates, sync and scaffold tools |
-| `markdown` | documentation templates, community health files |
 | `json` | governance inventory, policy, workspace manifest, OpenAPI |
 | `shell` | shell tooling and agent guardrail blocks |
 

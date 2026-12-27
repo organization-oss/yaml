@@ -36,7 +36,6 @@ jobs:
             java|package-java) default=java ;;
             kotlin|package-kotlin) default=kotlin ;;
             lua|package-lua) default=lua ;;
-            markdown|package-md) default=markdown ;;
             php|package-php) default=php ;;
             python|package-python) default=python ;;
             ruby|package-rb) default=ruby ;;
