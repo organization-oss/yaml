@@ -8,7 +8,7 @@ the new language repositories are live.
 
 | Section | Repositories |
 | --- | --- |
-| Applications (5) | `devops`, `lottery`, `news`, `stocks`, `wiki` |
+| Applications (4) | `lists`, `lottery`, `news`, `stocks` |
 | Games (3) | `crosswords`, `logic-grid`, `sudoku` |
 | Contracts (5) | `graphql`, `json`, `protobuf`, `sql`, `wit` |
 | Languages and formats (23) | `assembly`, `c`, `cpp`, `csharp`, `css`, `docker`, `go`, `haskell`, `html`, `java`, `kotlin`, `lua`, `prolog`, `python`, `ruby`, `rust`, `shell`, `swift`, `terraform`, `typescript`, `wat`, `yaml`, `zig` |

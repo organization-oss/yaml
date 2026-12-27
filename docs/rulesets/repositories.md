@@ -47,7 +47,6 @@ Open each repository’s rules page and create or update `main-protection`.
 
 | Repository | Rules |
 | --- | --- |
-| `devops` | [settings/rules](https://github.com/organization-oss/devops/settings/rules) |
 | `lottery` | [settings/rules](https://github.com/organization-oss/lottery/settings/rules) |
 | `news` | [settings/rules](https://github.com/organization-oss/news/settings/rules) |
 | `stocks` | [settings/rules](https://github.com/organization-oss/stocks/settings/rules) |

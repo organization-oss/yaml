@@ -47,7 +47,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 
 | Repository | Description | Set |
 | --- | --- | --- |
-| [`devops`](https://github.com/organization-oss/devops) | Async operations ingestor and dashboard for health, workflows, PR quotas, and backups. | [settings](https://github.com/organization-oss/devops/settings) |
 | [`lottery`](https://github.com/organization-oss/lottery) | Async lottery ingestor and statistical visualizer. | [settings](https://github.com/organization-oss/lottery/settings) |
 | [`news`](https://github.com/organization-oss/news) | Async news ingestor and reader. | [settings](https://github.com/organization-oss/news/settings) |
 | [`stocks`](https://github.com/organization-oss/stocks) | Async B3 market ingestor and visualizer. | [settings](https://github.com/organization-oss/stocks/settings) |
