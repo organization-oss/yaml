@@ -145,7 +145,7 @@ over SSH, and opens a pull request. It is idempotent.
 
 - Never edit the two event files by hand; change the template or run the sync.
 - Never copy reusable logic into a repository.
-- Experimental and scheduled workflows stay in `yaml`.
+- Experimental and timer-driven workflows stay in `yaml`.
 - The builder may not modify `.github/workflows/**`.
 
 

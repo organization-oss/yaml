@@ -1,7 +1,7 @@
 {
   "rank": "1.35",
   "title": "Wire bundle backup to the daily timer",
-  "context": "The bundle scripts are tested but not scheduled.",
+  "context": "The bundle scripts are tested but not timed.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4

@@ -1,7 +1,7 @@
 {
   "rank": "1.37",
   "title": "Add the repo-audit runner and issue-draft output",
-  "context": "Add a scheduled or manual `repo-audit` runner that builds repository context,",
+  "context": "Add a timed or manual `repo-audit` runner that builds repository context,",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4

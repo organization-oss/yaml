@@ -26,7 +26,7 @@ Total: 38 public repositories plus `private`. The `database-*`, `dashboard-*`,
 | Release | `release` | each repo, pointer to `yaml@release/v1` |
 | Agent | `issue_comment` with `/agent` | each repo, pointer to `yaml@release/v1` |
 
-No scheduled workflow is enabled. The templates exist; the schedules do not.
+No timer-driven workflow is enabled. The templates exist; the triggers do not.
 
 ## Credentials
 
