@@ -1,7 +1,7 @@
 # Mise en place
 
 Prepare every repository so workflows can be enabled later without rework. Nothing
-scheduled runs yet.
+runs on a timer yet.
 
 ## Per repository
 

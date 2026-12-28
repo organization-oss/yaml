@@ -1,6 +1,6 @@
 # Backup
 
-There is no scheduled backup workflow. The operator runs the backup over SSH,
+There is no automatic backup workflow. The operator runs the backup over SSH,
 which keeps the credential surface at one key and no token.
 
 ## Run

@@ -1,7 +1,7 @@
 {
   "rank": "2.2",
   "title": "Add run telemetry",
-  "context": "Scheduled runs lack a summary.",
+  "context": "Timed runs lack a summary.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4
