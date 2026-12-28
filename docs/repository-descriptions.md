@@ -20,7 +20,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 | [`json`](https://github.com/organization-oss/json) | Contract registry for JSON Schema, OpenAPI 3.1, and account governance. | [settings](https://github.com/organization-oss/json/settings) |
 | [`kotlin`](https://github.com/organization-oss/kotlin) | Reference Kotlin/JVM package that reuses Java code and adds JVM interop. | [settings](https://github.com/organization-oss/kotlin/settings) |
 | [`lua`](https://github.com/organization-oss/lua) | Reference Lua package with dependency-free helpers for embedded automation. | [settings](https://github.com/organization-oss/lua/settings) |
-| [`markdown`](https://github.com/organization-oss/markdown) | Reference Markdown package with templates, standards, and community files. | [settings](https://github.com/organization-oss/markdown/settings) |
 | [`prolog`](https://github.com/organization-oss/prolog) | Reference SWI-Prolog package with facts, rules, and PLUnit tests. | [settings](https://github.com/organization-oss/prolog/settings) |
 | [`protobuf`](https://github.com/organization-oss/protobuf) | Contract registry for Protobuf envelopes, events, and gRPC services. | [settings](https://github.com/organization-oss/protobuf/settings) |
 | [`python`](https://github.com/organization-oss/python) | Reference Python package with ETL pipelines, utilities, and tests. | [settings](https://github.com/organization-oss/python/settings) |
@@ -48,7 +47,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 
 | Repository | Description | Set |
 | --- | --- | --- |
-| [`devops`](https://github.com/organization-oss/devops) | Async operations ingestor and dashboard for health, workflows, PR quotas, and backups. | [settings](https://github.com/organization-oss/devops/settings) |
 | [`lottery`](https://github.com/organization-oss/lottery) | Async lottery ingestor and statistical visualizer. | [settings](https://github.com/organization-oss/lottery/settings) |
 | [`news`](https://github.com/organization-oss/news) | Async news ingestor and reader. | [settings](https://github.com/organization-oss/news/settings) |
 | [`stocks`](https://github.com/organization-oss/stocks) | Async B3 market ingestor and visualizer. | [settings](https://github.com/organization-oss/stocks/settings) |

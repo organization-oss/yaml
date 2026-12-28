@@ -8,10 +8,10 @@ the new language repositories are live.
 
 | Section | Repositories |
 | --- | --- |
-| Applications (5) | `devops`, `lottery`, `news`, `stocks`, `wiki` |
+| Applications (4) | `lists`, `lottery`, `news`, `stocks` |
 | Games (3) | `crosswords`, `logic-grid`, `sudoku` |
 | Contracts (5) | `graphql`, `json`, `protobuf`, `sql`, `wit` |
-| Languages and formats (24) | `assembly`, `c`, `cpp`, `csharp`, `css`, `docker`, `go`, `haskell`, `html`, `java`, `kotlin`, `lua`, `markdown`, `prolog`, `python`, `ruby`, `rust`, `shell`, `swift`, `terraform`, `typescript`, `wat`, `yaml`, `zig` |
+| Languages and formats (23) | `assembly`, `c`, `cpp`, `csharp`, `css`, `docker`, `go`, `haskell`, `html`, `java`, `kotlin`, `lua`, `prolog`, `python`, `ruby`, `rust`, `shell`, `swift`, `terraform`, `typescript`, `wat`, `yaml`, `zig` |
 | Meta (1) | `gardusi-gustavo` |
 | Private (1) | `private` |
 
@@ -26,7 +26,6 @@ the new language repositories are live.
 | `package-go` | `go` |
 | `package-java` | `java` |
 | `package-lua` | `lua` |
-| `package-md` | `markdown` |
 | `package-python` | `python` |
 | `package-rb` | `ruby` |
 | `package-rs` | `rust` |

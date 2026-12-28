@@ -36,7 +36,6 @@ jobs:
             java|package-java) default=java ;;
             kotlin|package-kotlin) default=kotlin ;;
             lua|package-lua) default=lua ;;
-            markdown|package-md) default=markdown ;;
             php|package-php) default=php ;;
             python|package-python) default=python ;;
             ruby|package-rb) default=ruby ;;
@@ -55,7 +54,7 @@ jobs:
             protobuf|proto) default=universal ;;
             graphql|json|sql|xml) default=universal ;;
             assembly|c|prolog|haskell) default=universal ;;
-            devops|lists|dashboard-template|lottery|news|routine|stocks|wiki) default=python ;;
+            lists|lottery|news|stocks) default=python ;;
             brick-breaker|box-pusher|checkers|chess|crosswords|cryptogram|falling-blocks|four-in-a-row|go|guess-person|guess-sequence|hangman|logic-grid|maze-chase|memory-match|minesweeper|nonograms|paddle-duel|reversi|snake|space-rocks|sudoku|tic-tac-toe|tile-merge|toggle-grid|word-search) default=rust ;;
             *) default=universal ;;
           esac

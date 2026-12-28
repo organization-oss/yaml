@@ -7,7 +7,7 @@ per language or format, and the profile.
 
 | Domain | Repos | Role |
 | --- | ---: | --- |
-| applications | 5 | `devops`, `lottery`, `news`, `stocks`, `wiki`; each owns `data/` and `schemas/` |
+| applications | 4 | `lists`, `lottery`, `news`, `stocks`; each owns `data/` and `schemas/` |
 | games | 3 | `crosswords`, `logic-grid`, `sudoku` |
 | contracts | 5 | `graphql`, `json`, `protobuf`, `sql`, `wit` |
 | packages | 24 | one reference per language or format, including `html`, `css`, `kotlin`, `yaml` |
@@ -63,7 +63,6 @@ not distributed; it only runs when a human dispatches it.
 | Repo | Responsibility |
 | --- | --- |
 | `yaml` | reusable workflows, caller templates, sync and scaffold tools |
-| `markdown` | documentation templates, community health files |
 | `json` | governance inventory, policy, workspace manifest, OpenAPI |
 | `shell` | shell tooling and agent guardrail blocks |
 

@@ -29,7 +29,6 @@ and removes `pipeline.yml`. Open the pull request from the compare link.
 - [ ] [gardusi-gustavo/package-java](https://github.com/organization-oss/package-java/compare/main...workflow/callers?expand=1)
 - [ ] [gardusi-gustavo/package-kotlin](https://github.com/organization-oss/package-kotlin/compare/main...workflow/callers?expand=1)
 - [ ] [gardusi-gustavo/package-lua](https://github.com/organization-oss/package-lua/compare/main...workflow/callers?expand=1)
-- [ ] [gardusi-gustavo/markdown](https://github.com/organization-oss/markdown/compare/main...workflow/callers?expand=1)
 - [ ] [gardusi-gustavo/package-php](https://github.com/organization-oss/package-php/compare/main...workflow/callers?expand=1)
 - [ ] [gardusi-gustavo/package-python](https://github.com/organization-oss/package-python/compare/main...workflow/callers?expand=1)
 - [ ] [gardusi-gustavo/package-rb](https://github.com/organization-oss/package-rb/compare/main...workflow/callers?expand=1)
