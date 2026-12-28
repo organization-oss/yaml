@@ -1,4 +1,4 @@
-# workflow-scheduled issues
+# workflow-timed issues
 
 Exported 2026-11-13 from the public GitHub API.
 

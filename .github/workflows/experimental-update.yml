@@ -1,4 +1,4 @@
-name: scheduled-update
+name: workflow-update
 
 # Pull-based caller update. The caller runs inside its own repository, so the
 # built-in GITHUB_TOKEN can push a branch and open a pull request there.

@@ -8,7 +8,7 @@
   },
   "spec": {
     "summary": "Commit each task output to its database branch and open one PR.",
-    "expected_outcome": "A scheduled run produces a reviewable PR.",
+    "expected_outcome": "A timed run produces a reviewable PR.",
     "acceptance_criteria": [
       "One PR per domain",
       "Squash merge policy is respected"
