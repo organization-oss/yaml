@@ -31,6 +31,7 @@ Open each repository’s rules page and create or update `main-protection`.
 | `wat` | [settings/rules](https://github.com/organization-oss/wat/settings/rules) |
 | `wit` | [settings/rules](https://github.com/organization-oss/wit/settings/rules) |
 | `yaml` | [settings/rules](https://github.com/organization-oss/yaml/settings/rules) |
+| `toml` | [settings/rules](https://github.com/organization-oss/toml/settings/rules) |
 | `zig` | [settings/rules](https://github.com/organization-oss/zig/settings/rules) |
 
 ## games
@@ -46,7 +47,6 @@ Open each repository’s rules page and create or update `main-protection`.
 | Repository | Rules |
 | --- | --- |
 | `lottery` | [settings/rules](https://github.com/organization-oss/lottery/settings/rules) |
-| `news` | [settings/rules](https://github.com/organization-oss/news/settings/rules) |
 | `stocks` | [settings/rules](https://github.com/organization-oss/stocks/settings/rules) |
 | `wiki` | [settings/rules](https://github.com/organization-oss/wiki/settings/rules) |
 

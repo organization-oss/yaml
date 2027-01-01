@@ -29,8 +29,8 @@
   "logic-grid": "Play-and-forget logic-grid app: full static UI, no accounts, no progress storage.",
   "sudoku": "Play-and-forget Sudoku app: generator, solver, no accounts, no progress storage.",
   "lottery": "Async lottery ingestor and statistical visualizer.",
-  "news": "Async news ingestor and reader.",
   "stocks": "Async B3 market ingestor and visualizer.",
   "gardusi-gustavo": "Account profile: taxonomy, operating model, and repository map.",
-  "private": "Operator-only vault for backups, raw notes, and drafts."
+  "private": "Operator-only vault for backups, raw notes, and drafts.",
+  "toml": "Central TOML manifests for organization-oss repository composition."
 }
