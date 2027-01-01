@@ -9,7 +9,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 | [`assembly`](https://github.com/organization-oss/assembly) | Reference x86-64 GNU assembly package with a small build-and-run harness. | [settings](https://github.com/organization-oss/assembly/settings) |
 | [`c`](https://github.com/organization-oss/c) | Reference C17 package with a Makefile, strict warnings, and tests. | [settings](https://github.com/organization-oss/c/settings) |
 | [`cpp`](https://github.com/organization-oss/cpp) | Reference C++20 package for algorithms, headers, CMake, and low-latency utilities. | [settings](https://github.com/organization-oss/cpp/settings) |
-| [`csharp`](https://github.com/organization-oss/csharp) | Reference C#/.NET package with a library, ASP.NET example, tests, and NuGet notes. | [settings](https://github.com/organization-oss/csharp/settings) |
 | [`css`](https://github.com/organization-oss/css) | Reference CSS package with tokens, reset, layout, utilities, and components. | [settings](https://github.com/organization-oss/css/settings) |
 | [`docker`](https://github.com/organization-oss/docker) | Reference Docker package with multi-stage build and runtime patterns. | [settings](https://github.com/organization-oss/docker/settings) |
 | [`go`](https://github.com/organization-oss/go) | Reference Go package with concurrent patterns, tests, and an HTTP example. | [settings](https://github.com/organization-oss/go/settings) |
@@ -27,7 +26,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 | [`rust`](https://github.com/organization-oss/rust) | Reference Rust package with a crate, CLI example, and tests. | [settings](https://github.com/organization-oss/rust/settings) |
 | [`shell`](https://github.com/organization-oss/shell) | Reference shell package with portable automation, hooks, and agent tooling. | [settings](https://github.com/organization-oss/shell/settings) |
 | [`sql`](https://github.com/organization-oss/sql) | Contract registry for relational DDL, migrations, and query patterns. | [settings](https://github.com/organization-oss/sql/settings) |
-| [`swift`](https://github.com/organization-oss/swift) | Reference Swift package with library and Apple runtime examples. | [settings](https://github.com/organization-oss/swift/settings) |
 | [`terraform`](https://github.com/organization-oss/terraform) | Reference Terraform package with modules, HCL, and Kubernetes examples. | [settings](https://github.com/organization-oss/terraform/settings) |
 | [`typescript`](https://github.com/organization-oss/typescript) | Reference TypeScript package with npm utilities and DOM helpers. | [settings](https://github.com/organization-oss/typescript/settings) |
 | [`wat`](https://github.com/organization-oss/wat) | Reference WebAssembly Text package with source and a runtime harness. | [settings](https://github.com/organization-oss/wat/settings) |
