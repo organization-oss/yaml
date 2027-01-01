@@ -31,6 +31,7 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 | [`wat`](https://github.com/organization-oss/wat) | Reference WebAssembly Text package with source and a runtime harness. | [settings](https://github.com/organization-oss/wat/settings) |
 | [`wit`](https://github.com/organization-oss/wit) | Contract registry for WebAssembly Component Model interfaces and worlds. | [settings](https://github.com/organization-oss/wit/settings) |
 | [`yaml`](https://github.com/organization-oss/yaml) | Reference YAML package with reusable Actions workflows, callers, and sync tooling. | [settings](https://github.com/organization-oss/yaml/settings) |
+| [`toml`](https://github.com/organization-oss/toml) | Central TOML manifests for organization-oss repository composition. | [settings](https://github.com/organization-oss/toml/settings) |
 | [`zig`](https://github.com/organization-oss/zig) | Reference Zig package with memory, C-interop, and cross-compilation examples. | [settings](https://github.com/organization-oss/zig/settings) |
 
 ## games
@@ -46,7 +47,6 @@ Use these in each repository’s GitHub **About** field. The settings link opens
 | Repository | Description | Set |
 | --- | --- | --- |
 | [`lottery`](https://github.com/organization-oss/lottery) | Async lottery ingestor and statistical visualizer. | [settings](https://github.com/organization-oss/lottery/settings) |
-| [`news`](https://github.com/organization-oss/news) | Async news ingestor and reader. | [settings](https://github.com/organization-oss/news/settings) |
 | [`stocks`](https://github.com/organization-oss/stocks) | Async B3 market ingestor and visualizer. | [settings](https://github.com/organization-oss/stocks/settings) |
 | [`wiki`](https://github.com/organization-oss/wiki) | Async wiki/media ingestor and static knowledge visualizer. | [settings](https://github.com/organization-oss/wiki/settings) |
 
