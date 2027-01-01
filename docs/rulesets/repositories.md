@@ -9,7 +9,6 @@ Open each repository’s rules page and create or update `main-protection`.
 | `assembly` | [settings/rules](https://github.com/organization-oss/assembly/settings/rules) |
 | `c` | [settings/rules](https://github.com/organization-oss/c/settings/rules) |
 | `cpp` | [settings/rules](https://github.com/organization-oss/cpp/settings/rules) |
-| `csharp` | [settings/rules](https://github.com/organization-oss/csharp/settings/rules) |
 | `css` | [settings/rules](https://github.com/organization-oss/css/settings/rules) |
 | `docker` | [settings/rules](https://github.com/organization-oss/docker/settings/rules) |
 | `go` | [settings/rules](https://github.com/organization-oss/go/settings/rules) |
@@ -27,7 +26,6 @@ Open each repository’s rules page and create or update `main-protection`.
 | `rust` | [settings/rules](https://github.com/organization-oss/rust/settings/rules) |
 | `shell` | [settings/rules](https://github.com/organization-oss/shell/settings/rules) |
 | `sql` | [settings/rules](https://github.com/organization-oss/sql/settings/rules) |
-| `swift` | [settings/rules](https://github.com/organization-oss/swift/settings/rules) |
 | `terraform` | [settings/rules](https://github.com/organization-oss/terraform/settings/rules) |
 | `typescript` | [settings/rules](https://github.com/organization-oss/typescript/settings/rules) |
 | `wat` | [settings/rules](https://github.com/organization-oss/wat/settings/rules) |
