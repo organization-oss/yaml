@@ -1,0 +1,52 @@
+services:
+  caddy:
+    build:
+      context: .
+      dockerfile: caddy.dockerfile
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    mem_limit: 64m
+
+  api:
+    build:
+      context: ${GAMES_API_DIR:-../games-api}
+      dockerfile: ${GAMES_API_DOCKERFILE:-./api.dockerfile}
+    restart: unless-stopped
+    environment:
+      PORT: 8080
+      DATABASE_URL: ${DATABASE_URL:-postgres://games:games@postgres:5432/games?sslmode=disable}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    mem_limit: 128m
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: games
+      POSTGRES_USER: games
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-games}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgresql.conf:/etc/postgresql/postgresql.conf:ro
+    command: postgres -c config_file=/etc/postgresql/postgresql.conf
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U games"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    mem_limit: 384m
+
+volumes:
+  caddy_data:
+  caddy_config:
+  pgdata:
