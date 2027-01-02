@@ -1,0 +1,4 @@
+game: guess-sequence
+contract: 1
+model: null
+baseline: solver

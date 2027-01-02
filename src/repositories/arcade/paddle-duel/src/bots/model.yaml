@@ -1,0 +1,4 @@
+game: paddle-duel
+contract: 1
+model: null
+baseline: solver

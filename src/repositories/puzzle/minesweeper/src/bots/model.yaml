@@ -1,0 +1,4 @@
+game: minesweeper
+contract: 1
+model: null
+baseline: solver
